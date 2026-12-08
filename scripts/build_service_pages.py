@@ -12,7 +12,7 @@ for filename in ['index.html','experiences.html','framingham.html','westwood.htm
   para=etree.Element('p');etree.SubElement(para,'a',href='/about').text='About Modern Wellness';faq[0].getparent().addprevious(para)
  if filename=='faq.html':
   answer=d.xpath('//details[summary[contains(.,"private event")]]//div[contains(@class,"faq-answer")]')
-  if answer and not answer[0].xpath('.//a[@href="/private-events"]'):
+  if answer and not answer[0].xpath('.//a[starts-with(@href,"/private-events")]'):
    para=etree.SubElement(answer[0],'p');etree.SubElement(para,'a',href='/private-events').text='Explore Framingham private events →'
  p.write_text('<!doctype html>'+html.tostring(d.getroot(),encoding='unicode',method='html'))
 base=html.parse(str(DIST/'experiences.html'))
@@ -44,6 +44,10 @@ for slug,title,kind in SPECS:
  paragraphs=''.join(html.tostring(p,encoding='unicode') for p in detail.xpath('./p'))
  duration=''.join(html.tostring(p,encoding='unicode') for p in card.xpath('./p[contains(@class,"service-duration")]'))
  loc='Framingham & Westwood' if kind=='both' else ('Westwood' if kind=='westwood' else 'Framingham')
+ intro={
+  'infrared-sauna':'Enjoy infrared sauna at Modern Wellness in Framingham or Westwood, Massachusetts. Include it in a Framingham contrast therapy session or day pass, or reserve the Westwood Recovery Room for a private 90-minute visit.',
+  'cold-plunge':'Try cold plunge at Modern Wellness in Framingham or Westwood, Massachusetts. Pair it with sauna time during a Framingham contrast therapy session or day pass, or enjoy both in a private Westwood Recovery Room reservation.',
+ }.get(slug,intro)
  body='<section class="hero"><div><a class="breadcrumb" href="/experiences.html">← All experiences</a><div class="eyebrow">'+loc+'</div><h1>'+esc(title)+'</h1><p>'+esc(intro)+'</p>'+duration+'</div>'+html.tostring(image,encoding='unicode')+'</section>'
  body+='<section class="services"><h2>A little time for yourself.</h2>'+paragraphs+'</section><section><h2>Plan your visit.</h2>'
  if kind in ('both','framingham','premium'):
@@ -53,7 +57,7 @@ for slug,title,kind in SPECS:
  body+='</section><section class="services">'+note+'</section>'
  page(slug,title+' in '+loc+', MA | Modern Wellness',intro+' Explore '+title.lower()+' at Modern Wellness in '+loc+', MA, with location details and ways to visit.',body)
 # Private events retain their established URL and stay distinct from ordinary Westwood bookings.
-page('private-events','Private Spa Events in Framingham | Modern Wellness','Plan a private event at Modern Wellness in Framingham. Email our team to discuss your group, preferred date and the experiences you would like to enjoy.','<section><a class="breadcrumb" href="/framingham.html">← Framingham Longevity Spa</a><div class="eyebrow">Gather in Framingham</div><h1>A little space to come together.</h1><p>Our Framingham Longevity Spa can be booked for private events. Bring people together for time to unwind and enjoy the space.</p><h2>Let’s plan your event.</h2><p>Email us with your preferred date, group size, and what you have in mind. Our team will help you plan the details and confirm availability and pricing.</p><p class="contact-email">hello@modernwellspa.com</p><a href="/framingham.html#services">Explore Framingham experiences →</a><h2>Looking for a small private visit in Westwood?</h2><p>The Westwood Recovery Room offers private 90-minute reservations for up to four people. This is a separate way to visit, with its own pricing and availability.</p><a href="/westwood.html#private-pricing">Explore Westwood private sessions →</a></section>')
+page('private-events','Private Spa Events & Group Retreats in Framingham | Modern Wellness','Plan a private event at Modern Wellness in Framingham, MA. Tell us about your group celebration, wellness workshop, or team retreat using our inquiry form.',(ROOT/'content/private-events.html').read_text())
 page('about','About Modern Wellness | Framingham & Westwood, MA','Get to know Modern Wellness: a Longevity Spa in Framingham and a Recovery Room inside PEX in Westwood, with different ways to make time for yourself.','<section><div class="eyebrow">Modern Wellness</div><h1>Two spaces. Your kind of reset.</h1><p>Modern Wellness brings together warmth, water, stillness, and restorative experiences in Framingham and Westwood, Massachusetts.</p><h2>Framingham Longevity Spa</h2><p>Come for an individual service, enjoy our day pass for up to 3 hours, or make wellness part of your routine. Our team will help guide your visit.</p><a href="/framingham.html">Explore Framingham →</a><h2>Westwood Recovery Room</h2><p>Inside PEX, enjoy a private 90-minute reservation on Friday evenings and weekends, subject to availability. PEX clients also have exclusive shared access during flex hours.</p><a href="/westwood.html">Explore Westwood →</a></section>')
 # Link service pages from existing cards without adding a second top-level menu.
 lookup={title:slug for slug,title,_ in SPECS}

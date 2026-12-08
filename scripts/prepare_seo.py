@@ -7,7 +7,7 @@ BASE='https://www.modernwellspa.com'
 PAGES={
 'index.html':('Modern Wellness | Wellness Spa in Framingham & Westwood, MA','Find your reset at Modern Wellness in Framingham and Westwood, MA. Explore therapies, Framingham 3-hour day passes, and Westwood private sessions.'),
 'framingham.html':('Framingham Wellness Spa, Therapies & Pricing | Modern Wellness','Explore Modern Wellness in Framingham: sauna, cold plunge, salt therapy and more. Compare 3-hour day passes, individual sessions, memberships and pricing.'),
-'westwood.html':('Westwood Recovery Room & Private Sessions | Modern Wellness','Explore the Modern Wellness Recovery Room inside PEX in Westwood, MA. Book a private 90-minute visit or learn about access exclusively for PEX clients.'),
+'westwood.html':('Westwood Sauna, Cold Plunge & Recovery Room | Modern Wellness','Explore infrared sauna, cold plunge, red light and compression in Westwood, MA. Reserve a private 90-minute session; shared access is for PEX clients.'),
 'experiences.html':('Wellness Therapies in Framingham & Westwood | Modern Wellness','Explore sauna, cold plunge, compression and other wellness experiences. Find which therapies are available at each Modern Wellness location.'),
 'faq.html':('Visit FAQs, Reservations & What to Bring | Modern Wellness','Plan your Modern Wellness visit with answers about booking, walk-ins, day passes, private sessions and what to bring to Framingham or Westwood.'),
 'pricing.html':('Framingham & Westwood Spa Pricing | Modern Wellness','Compare ways to visit Modern Wellness, from Framingham 3-hour day passes to Westwood private 90-minute sessions. Find pricing for your location.'),
