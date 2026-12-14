@@ -24,7 +24,7 @@ for p in DIST.glob('*.html'):
  assert canon==[expected],p
  graph=json.loads(d.xpath('//script[@type="application/ld+json"]/text()')[0])['@graph'];assert 'Wellesley' not in json.dumps(graph)
  for b in graph:
-  if b['@type']=='DaySpa':assert b['address']['addressLocality'] in ['Framingham','Westwood']
+  if b['@type']=='DaySpa':assert b['address']['addressLocality'] == 'Framingham'
  assert d.xpath('//meta[@name="robots"]/@content')==(['noindex, follow'] if p.name in noindex else []),p
  if p.name not in noindex:canonicals.add(expected)
  for u in d.xpath('//a/@href|//img/@src|//script/@src|//link[@rel="stylesheet"]/@href'):

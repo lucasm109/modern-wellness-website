@@ -1,18 +1,18 @@
 {
   "infrared-sauna.html": {
     "path": "/infrared-sauna",
-    "title": "Infrared sauna in Framingham & Westwood, MA | Modern Wellness",
-    "description": "Enjoy infrared sauna at Modern Wellness in Framingham or Westwood, Massachusetts. Include it in a Framingham contrast therapy session or day pass, or reserve the Westwood Recovery Room for a private 90-minute visit. Explore infrared sauna at Modern Wellness in Framingham & Westwood, MA, with location details and ways to visit."
+    "title": "Infrared sauna in Framingham, MA | Modern Wellness",
+    "description": "Enjoy infrared sauna at Modern Wellness in Framingham, Massachusetts. Include it in a Framingham contrast therapy session or day pass,. Explore infrared sauna at Modern Wellness in Framingham, MA, with location details and ways to visit."
   },
   "cold-plunge.html": {
     "path": "/cold-plunge",
-    "title": "Cold plunge in Framingham & Westwood, MA | Modern Wellness",
-    "description": "Try cold plunge at Modern Wellness in Framingham or Westwood, Massachusetts. Pair it with sauna time during a Framingham contrast therapy session or day pass, or enjoy both in a private Westwood Recovery Room reservation. Explore cold plunge at Modern Wellness in Framingham & Westwood, MA, with location details and ways to visit."
+    "title": "Cold plunge in Framingham, MA | Modern Wellness",
+    "description": "Try cold plunge at Modern Wellness in Framingham, Massachusetts. Pair it with sauna time during a Framingham contrast therapy session or day pass,. Explore cold plunge at Modern Wellness in Framingham, MA, with location details and ways to visit."
   },
   "compression-therapy.html": {
     "path": "/compression-therapy",
-    "title": "Normatec compression in Framingham & Westwood, MA | Modern Wellness",
-    "description": "Rhythmic air compression around your legs while you recline. Explore normatec compression at Modern Wellness in Framingham & Westwood, MA, with location details and ways to visit."
+    "title": "Normatec compression in Framingham, MA | Modern Wellness",
+    "description": "Rhythmic air compression around your legs while you recline. Explore normatec compression at Modern Wellness in Framingham, MA, with location details and ways to visit."
   },
   "guided-meditation.html": {
     "path": "/guided-meditation",
@@ -49,11 +49,6 @@
     "title": "Flowpresso in Framingham, MA | Modern Wellness",
     "description": "Full-body compression, gentle warmth, and deep pressure in a dedicated appointment. Explore flowpresso at Modern Wellness in Framingham, MA, with location details and ways to visit."
   },
-  "red-light-therapy.html": {
-    "path": "/red-light-therapy",
-    "title": "Red light therapy in Westwood, MA | Modern Wellness",
-    "description": "Red and near-infrared light in the Westwood Recovery Room. Explore red light therapy at Modern Wellness in Westwood, MA, with location details and ways to visit."
-  },
   "private-events.html": {
     "path": "/private-events",
     "title": "Private Spa Events & Group Retreats in Framingham | Modern Wellness",
@@ -61,12 +56,12 @@
   },
   "about.html": {
     "path": "/about",
-    "title": "About Modern Wellness | Framingham & Westwood, MA",
-    "description": "Get to know Modern Wellness: a Longevity Spa in Framingham and a Recovery Room inside PEX in Westwood, with different ways to make time for yourself."
+    "title": "About Modern Wellness | Framingham, MA",
+    "description": "Get to know Modern Wellness, a Longevity Spa in Framingham, Massachusetts. Explore day passes, individual therapies, and private events."
   },
   "404.html": {
     "path": "/404",
     "title": "Page Not Found | Modern Wellness",
-    "description": "This page is unavailable. Find Modern Wellness locations, experiences, pricing and booking information."
+    "description": "This page is unavailable. Find Modern Wellness services, experiences, pricing and booking information."
   }
 }

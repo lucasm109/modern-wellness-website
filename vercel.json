@@ -42,7 +42,7 @@
     },
     {
       "source": "/westwood-compression.html",
-      "destination": "/westwood.html#services",
+      "destination": "/framingham.html",
       "permanent": true
     },
     {
@@ -57,7 +57,7 @@
     },
     {
       "source": "/red-light.html",
-      "destination": "/red-light-therapy",
+      "destination": "/experiences.html",
       "permanent": true
     },
     {
@@ -67,12 +67,12 @@
     },
     {
       "source": "/westwood-infrared-sauna.html",
-      "destination": "/westwood.html#services",
+      "destination": "/framingham.html",
       "permanent": true
     },
     {
       "source": "/westwood-cold-plunge.html",
-      "destination": "/westwood.html#services",
+      "destination": "/framingham.html",
       "permanent": true
     },
     {
@@ -107,7 +107,7 @@
     },
     {
       "source": "/copy-of-pricing",
-      "destination": "/westwood.html#private-pricing",
+      "destination": "/framingham.html",
       "permanent": true
     },
     {
@@ -182,7 +182,7 @@
     },
     {
       "source": "/red-light-therapy.html",
-      "destination": "/red-light-therapy",
+      "destination": "/experiences.html",
       "permanent": true
     },
     {
@@ -279,6 +279,26 @@
       "source": "/copy-of-hot-tub",
       "destination": "/cold-plunge",
       "permanent": true
+    },
+    {
+      "source": "/westwood",
+      "destination": "/framingham.html",
+      "permanent": true
+    },
+    {
+      "source": "/westwood.html",
+      "destination": "/framingham.html",
+      "permanent": true
+    },
+    {
+      "source": "/westwood-parking-guide.pdf",
+      "destination": "/framingham-parking-guide.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/red-light-therapy",
+      "destination": "/experiences.html",
+      "permanent": true
     }
   ],
   "headers": [
@@ -347,10 +367,6 @@
     {
       "source": "/flowpresso",
       "destination": "/flowpresso.html"
-    },
-    {
-      "source": "/red-light-therapy",
-      "destination": "/red-light-therapy.html"
     },
     {
       "source": "/private-events",

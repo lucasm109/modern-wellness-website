@@ -1,6 +1,6 @@
 # Modern Wellness
 
-Static website for the Framingham Longevity Spa and Westwood Recovery Room. Public source is in `dist/`; no build dependencies or environment variables are needed. Vercel serves `dist/` using `vercel.json` and redirects retired service URLs to location services.
+Static website for the Framingham Longevity Spa. Public source is in `dist/`; no build dependencies or environment variables are needed. Vercel serves `dist/` using `vercel.json` and redirects retired service URLs to location services.
 
 Pricing uses native accessible disclosure sections: compact on phones, expanded on larger screens. FAQs, policy PDFs, and parking PDFs are hosted locally. Policy wording was carried over from the published Modern Wellness website.
 
