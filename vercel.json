@@ -299,6 +299,11 @@
       "source": "/red-light-therapy",
       "destination": "/experiences.html",
       "permanent": true
+    },
+    {
+      "source": "/events/private-event-brochure.pdf",
+      "destination": "/private-event-brochure.pdf",
+      "permanent": true
     }
   ],
   "headers": [
@@ -323,6 +328,19 @@
         {
           "key": "X-Robots-Tag",
           "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/private-event-brochure.pdf",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/pdf"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Modern-Wellness-Private-Events.pdf\""
         }
       ]
     }
